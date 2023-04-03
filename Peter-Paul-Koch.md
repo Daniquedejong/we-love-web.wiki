@@ -1,1 +1,0 @@
-## We ♥ Web met Peter-Paul Koch, over browserdiversiteit
