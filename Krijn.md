@@ -1,6 +1,6 @@
 
 <img src="https://github.com/Daniquedejong/we-love-web/assets/112856683/ab737ae8-b2d4-42b6-a9a5-250e71c3dc3b" width=30%>
-<img src="https://github.com/Daniquedejong/we-love-web/assets/112856683/c6805660-c305-4f1d-a9ea-f726ad5b0c2e" width=30%>
+<img src="https://github.com/Daniquedejong/we-love-web/assets/112856683/c6805660-c305-4f1d-a9ea-f726ad5b0c2e" width=20%>
 
 
 
